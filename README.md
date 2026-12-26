@@ -10,7 +10,7 @@
 
 ## 下载
 
-[CardCounter V1.5.zip](./CardCounter-v1.5.zip?raw=true)
+[CardCounter-v1.5.zip](./CardCounter-v1.5.zip?raw=true)
 
 ## 安装方法
 
